@@ -4,27 +4,38 @@ Thanks for your interest in adding to our DAO Resource Collection! To ensure you
 ## Contributing Guidelines
 Submissions need to contain the following:
 
-Each Page Includes:
+Each Record Includes:
 
-- Title of the Post
+- Title of the Event
 
 Example:
 ``title: Working Constitution of the Optimism Collective``
 
-- Protocol
+- Description / Intention (1-2 sentences)
 
 Example:
-``protocol: Optimism``
+``description: The Optimism Collective is an experiment in decentralized governance that aims to fund public goods that improve well-being. Its Working Constitution is a transitory document that will be in effect for no more than 4 years and sets the foundation for a fair and democratic decentralized governance model.``
 
-- Date of the post (dd.mm.year)
+- Organization Name
 
 Example:
-``date: 26.04.2022``
+``organization: Optimism``
 
 - Link to the original source
 
 Example:
 ``link: https://gov.optimism.io/t/working-constitution-of-the-optimism-collective/55``
+
+- Record Type
+
+Example:
+``type: Discourse forum post``
+
+
+- Date of the post or most recently updated (dd.mm.year)
+
+Example:
+``date: 26.04.2022``
 
 - Main Category (only one)
 
@@ -35,11 +46,6 @@ Example:
 
 Example:
 ``subcategory: Constitution, Governance``
-
-- Description / Intention (1-2 sentences)
-
-Example:
-``description: The Optimism Collective is an experiment in decentralized governance that aims to fund public goods that improve well-being. Its Working Constitution is a transitory document that will be in effect for no more than 4 years and sets the foundation for a fair and democratic decentralized governance model.``
 
 - Link to Outcome (if any)
 
