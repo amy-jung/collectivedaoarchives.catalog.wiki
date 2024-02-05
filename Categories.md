@@ -1,29 +1,37 @@
-## **Operations & Tools** 
-**Description:** Guides, Manuals, Resources that provide guidance on structures and define processes for day-to-day operations.
+Categories help users explore various topics across DAOs. Additionally, it consolidates taxonomy while improving labeling for LLMs.
 
-**Sub-Categories include**: Reports, Guides, Knowledge Management, Entity Formation, Regulation & Policy, Service Providers
+The current categories are created from a mix our selection of experts, this study on ["Classifying Proposals of Decentralized Autonomous Organizations Using Large Language Models"](https://arxiv.org/abs/2401.07059), and gpt-4 input. 
 
-## **Funding & Finances** 
-**Description:** Information related to financial resources, management, and accounting practices of the organization.
+Categories are not meant to be MECE (Mutually Exclusive, Collectively Exhaustive). Given the cross-functional nature of most records, it can fall under multiple Categories.
 
-**Sub-Categories include**: Budgets, Grants, Treasury Management, Compensation
 
-## **Contributor Experience** 
-**Description:** Experience and processes for individuals who contribute to the organization, such as employees, community members, or partners.
+## Organizational Structure and Operations (Organizational):
+Records in this category contain information on organization wide frameworks, template, guides, how-tos, lists that describe the relationships of its parts and roles. Rather than focus on specific domain topics, it looks at overarching structures.
 
-**Sub-Categories include**: Onboarding, Hiring, Compensation, Roles, Surveys
+**Sub-Categories include:** Stakeholder Maps, Org Chart / Structures, Entity, Onboarding, Hiring, Membership, Roles, Operations, Multisig, Compensation Framework, Working Groups Framework, Sub-DAOs Framework, Team Framework, Committee Framework, Domain Team Framework, Council Framework.
 
-## **Organizational** 
-**Description:** Documents the structure, governance, and management of the organization, including an organization's goals and values.
 
-**Sub-Categories include**: Mission/Values/Vision/Principles, Manifesto/Constitution, Lore, Org Structure / Stakeholder/ People Map, Org Chart, Code of Conduct, Conflict Resolution
+## Culture:
+Records under this category the collection of values, expectations, and practices that guide and inform the actions of an organization's members.
 
-## **Product/Protocol Development & Management** 
-**Description:** Processes and resources that document the full lifecycle of design, development, and maintenance of product/protocol.
+**Sub-Categories include:** Lore, Mission, Principles, Values, Vision, Manifesto/Constitution, Conflict Resolution, Incentives, Contributor Experience
 
-**Sub-Categories include**: Vision, Roadmap, RFP, Path to Decentralization, KPIs, User Research, M&A/Partnerships, Security
 
-## **Governance & Decision Making** 
-**Description:** Related to the development and facilitation of rules that define how decisions should be made.
+## Financial / Treasury Management (Finance and Treasury):
+Records in this category focus on topics related to financial resources, management, and accounting practices of the organization.
 
-**Sub-Categories include**: Voting Mechanisms, Governance Framework, Delegation, Conflicts of Interest, Elections, Council, By-Laws
+**Sub-Categories include:** Budgets, Grants, Treasury Management, Compensation, Assets, Incentives, Token Swap, Fund, Revenue, Taxes, Liquidity Bootstrapping, Multisig
+
+
+## Governance: 
+Records in this category are related to the development and facilitation of rules that define an organization's authorities, decision making process and policies.
+
+**Sub-Categories include:** Governance Framework, Proposal Process, Voting Mechanisms, Policy, Delegation, Conflicts of Interest, Elections, Council, By-Laws, Code of Conduct, Conflict Resolution, Manifesto/Constitution, Veto, Multisig, Security
+
+
+## Product / Protocol Development and Management (Product / Protocol Development):
+Records in this category capture processes of the full lifecycle of design, development, and maintenance of product/protocol, from setting the direction, planning, strategy, creating teams, to measuring progress.
+
+**Sub-Categories include:** Manifesto/Constitution, Vision
+Mandate, Principles, Goals / Objectives, KPIs (Key Performance Indicators), Product / Protocol Features, Roadmap
+Path to Decentralization, User Research, M&A/Partnerships, Integrations, Grants / Grants Program, Incentives, Liquidity Bootstrapping, Security, RFP (Request for Proposal), Teams, Working Groups, Sub-DAOs, Committees, Domain Teams, Councils, Programs & Initiatives, Risk Framework, Technical Contribution Framework, Audits, Legal
