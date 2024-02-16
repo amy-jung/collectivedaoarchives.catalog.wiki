@@ -1,4 +1,4 @@
-Categories help users explore various topics across DAOs. Additionally, it consolidates taxonomy while improving labeling for LLMs.
+Categories help users explore various topics across DAOs. Additionally, it consolidates terminology while improving labeling for LLMs.
 
 The current categories are created from a mix our selection of experts, this study on ["Classifying Proposals of Decentralized Autonomous Organizations Using Large Language Models"](https://arxiv.org/abs/2401.07059), and gpt-4 input. 
 
